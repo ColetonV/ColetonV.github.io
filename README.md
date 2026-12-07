@@ -2,7 +2,7 @@
 [Resume](resume.md) | [Projects](projects.md) | [About Me](about.md) | [Contact](contact.md)
 # Welcome
 
-IT support | Class 5 drivers license with my own personal reliable vehicle
+Entry-Level Administrative & Support Services | Access to WorkBC Wage Subsidy | Class 5 drivers license with personal reliable vehicle
 
 ![Portrait](Portrait.jpeg)
 
