@@ -3,6 +3,6 @@
 
 ## [Email](mailto:coletonv13@gmail.com)
 
-## [LinkedIn](https://linkedin.com/in/coleton-vowles-194999365)
+## [LinkedIn](https://linkedin.com/in/coletonv)
 
 ## [GitHub](https://github.com/ColetonV)
