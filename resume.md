@@ -5,3 +5,4 @@
 [Resume PDF Download](<Coleton - Resume 2026.pdf>)
 
 ![Resume](<ColetonResume26_pg1.jpg>)
+![Resume](<ColetonResume26_pg2.jpg>)
