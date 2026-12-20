@@ -2,7 +2,7 @@
 [Resume](resume.md) | [Projects](projects.md) | [About Me](about.md) | [Contact](contact.md)
 # Welcome
 
-Entry-Level Administrative & Support Services | Access to WorkBC Wage Subsidy | Class 5 drivers license with personal reliable vehicle
+IT Support | Access to WorkBC Wage Subsidy | Class 5 drivers license with personal reliable vehicle
 
 ![Portrait](Portrait.jpeg)
 
