@@ -10,4 +10,3 @@ My current focus is building practical, hands-on experience through home labs an
 
 I believe strong documentation, customer service, and troubleshooting skills are the foundation of effective IT professionals.
 
-I always seek to expand my knowledge through certifications, volunteering, and personal projects.
